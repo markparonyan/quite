@@ -1,0 +1,59 @@
+---
+title: "Showcase"
+description: "Example post"
+publishDate: 2026-08-22
+tags: [example]
+---
+
+import { Image } from "astro:assets";
+import { withBase } from "../../lib/urls";
+import streetInVenice from "../../assets/posts/John-Singer-Sargent-A-Street-in-Venice.jpg";
+
+> “There is no greatness where there is no simplicity, goodness, and truth.” 
+  ~ Leo Tolstoy, War and Peace
+
+
+## Heading 
+
+- short list 
+- consists of two 
+
+### A smaller heading
+
+1. Write in Markdown.
+2. Add components with MDX.
+
+<dl>
+  <dt>Words</dt>
+  <dd>Set in Alegreya.</dd>
+  <dt>Headings</dt>
+  <dd>Set in Alegreya Sans.</dd>
+</dl>
+
+## Code
+
+```js
+const note = "keep it simple";
+console.log(note);
+```
+
+| Element | Purpose |
+| --- | --- |
+| Type  | Comfortable reading |
+| Color | Automatic light and dark modes |
+
+## Image
+
+<figure>
+  <Image
+    src={streetInVenice}
+    alt="Two figures standing in a narrow Venetian street"
+    width={760}
+  />
+  <figcaption>
+    John Singer Sargent, <cite>A Street in Venice</cite>, c. 1880–1882.
+  </figcaption>
+</figure>
+
+---
+Thank you! Check out the <a href={withBase("/photos/")}>photos page</a> as well.
